@@ -1,0 +1,75 @@
+! Title: Ads Auto Blocklist
+! Description: Auto-generated ad blocklist from AdGuardHome DNS query logs
+! Homepage: https://github.com/zzusec/ads-blocklist
+! Last modified: 2026-12-24
+! Expires: 1 day
+! Entries: 65
+!
+! ===== core ad families =====
+||pangolin-sdk-toutiao.com^$important
+||pangolin-sdk-toutiao1.com^$important
+||pangolin-sdk-toutiao-b.com^$important
+||pglstatp-toutiao.com^$important
+||gdt.qq.com^$important
+||e.qq.com^$important
+||ugdtimg.com^$important
+||gdtimg.com^$important
+||mobads.baidu.com^$important
+||mobads-logs.baidu.com^$important
+||luimg.baidu.com^$important
+||bdurl.net^$important
+||adash.ut.taobao.com^$important
+||adashbc.ut.taobao.com^$important
+||adashxgc.ut.taobao.com^$important
+||baichuan-sdk.taobao.com^$important
+||baichuan-sdk.alicdn.com^$important
+||imgcps.jd.com^$important
+||imgcps1.jd.com^$important
+||imgcps2.jd.com^$important
+||imgcps3.jd.com^$important
+||union-click.jd.com^$important
+||mllog.jd.com^$important
+||ccc-x.jd.com^$important
+||im-x.jd.com^$important
+||mars.jd.com^$important
+||dgstatic.jd.com^$important
+||squnit-api-ai.jd.com^$important
+||open.e.kuaishou.com^$important
+||adkwai.com^$important
+||adukwai.com^$important
+||ads-i1.xhscdn.com^$important
+||ads.xhscdn.com^$important
+||lng.xiaohongshu.com^$important
+||umeng.com^$important
+||uyunad.com^$important
+||app-ads-services.com^$important
+||appsflyersdk.com^$important
+||appsflyer.com^$important
+||adjust.com^$important
+||kochava.com^$important
+||singular.net^$important
+||appmetrica.yandex.com^$important
+||doubleclick.net^$important
+||doubleclick-cn.net^$important
+||googlesyndication.com^$important
+||googlesyndication-cn.com^$important
+||googletagservices-cn.com^$important
+||googleadservices.com^$important
+||amazon-adsystem.com^$important
+||rubiconproject.com^$important
+||adnxs.com^$important
+||pubmatic.com^$important
+||openx.net^$important
+||miaozhen.com^$important
+||admaster.com.cn^$important
+||gridsumdissector.com^$important
+||xdmssp.com^$important
+||chinaliftoff.io^$important
+||chinaliftoff-creatives.io^$important
+!
+! ===== discovered from querylog =====
+||array806.prod.do.dsp.mp.microsoft.com^$important
+||array819.prod.do.dsp.mp.microsoft.com^$important
+||array818.prod.do.dsp.mp.microsoft.com^$important
+||array821.prod.do.dsp.mp.microsoft.com^$important
+||adx.roiplusad.com^$important

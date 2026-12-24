@@ -1,0 +1,13 @@
+! Title: Ads Auto Blocklist - manual extras
+! Description: Manual extra ad domains that are not from automatic scanning
+! Last modified: 2026-12-24
+!
+! ===== 51wnl / wannianli =====
+||ad.51wnl.com^$important
+||ad-android.51wnl.com^$important
+||lkme.cc^$important
+||api.freed.so^$important
+||log-dmp.suishenyun.cn^$important
+||client-dmp.suishenyun.cn^$important
+||pc.suishenyun.net^$important
+||v0-client-lz.rili.cn^$important

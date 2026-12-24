@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/zzusec/ads-blocklist
 ! Last modified: 2026-12-24
 ! Expires: 1 day
-! Entries: 76
+! Entries: 84
 !
 ! ===== core ad families =====
 ||pangolin-sdk-toutiao.com^$important
@@ -84,3 +84,11 @@
 ||saxn.sina.com.cn^$important
 ||adimg.vue.weibo.com^$important
 ||u1.img.mobile.sina.cn^$important
+||adn.51wnl-cq.com^$important
+||dspad.51wnl-cq.com^$important
+||keystonex3.academy^$important
+||multisigx1.academy^$important
+||onekeypro1.academy^$important
+||web3coding.academy^$important
+||tronmaster.academy^$important
+||yhnujmikolpizxc.net^$important

@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/zzusec/ads-blocklist
 ! Last modified: 2026-12-24
 ! Expires: 1 day
-! Entries: 66
+! Entries: 67
 !
 ! ===== core ad families =====
 ||pangolin-sdk-toutiao.com^$important
@@ -74,3 +74,4 @@
 ||array821.prod.do.dsp.mp.microsoft.com^$important
 ||adx.roiplusad.com^$important
 ||ssp.iytcdn.com^$important
+||download1.szyqzckj.cn^$important

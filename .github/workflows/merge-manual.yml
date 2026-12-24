@@ -1,0 +1,49 @@
+name: merge-manual-rules
+on:
+  push:
+    paths:
+      - ads.txt
+      - manual-extra.txt
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge manual-extra.txt into ads.txt
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          ads = Path('ads.txt')
+          man = Path('manual-extra.txt')
+          a = ads.read_text(encoding='utf-8').splitlines()
+          m = [l.strip() for l in man.read_text(encoding='utf-8').splitlines() if l.strip().startswith('||')]
+          have = {l.strip() for l in a if l.strip().startswith('||')}
+          missing = [r for r in m if r not in have]
+          if not missing:
+              print('no missing rules')
+              raise SystemExit(0)
+          marker = '! ===== manual rules ====='
+          if marker in a:
+              i = a.index(marker) + 1
+              a[i:i] = missing
+          else:
+              a += ['', marker] + missing
+          ads.write_text('\n'.join(a) + '\n', encoding='utf-8')
+          print('added', len(missing))
+          PY
+      - name: Commit and push
+        run: |
+          if git diff --quiet -- ads.txt; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "ads-auto-bot"
+          git config user.email "zzusec@users.noreply.github.com"
+          git add ads.txt
+          git commit -m "merge manual rules into ads.txt"
+          git push
